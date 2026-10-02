@@ -9,7 +9,7 @@ import {
 } from './definitions';
 import { formatCurrency } from './utils';
 
-const sql = neon(process.env.DATABASE_URL!);
+const sql = neon(process.env.NEON_DATABASE_URL!);
 
 export async function fetchRevenue() {
   try {

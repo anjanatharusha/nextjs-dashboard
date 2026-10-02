@@ -7,7 +7,7 @@ import { signIn } from '@/auth';
 import { AuthError } from 'next-auth';
 import { neon } from '@neondatabase/serverless';
 
-const sql = neon(process.env.DATABASE_URL!);
+const sql = neon(process.env.NEON_DATABASE_URL!);
 
 const FormSchema = z.object({
     id: z.string(),

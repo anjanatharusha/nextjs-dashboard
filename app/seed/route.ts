@@ -2,7 +2,7 @@ import bcrypt from 'bcrypt';
 import { neon } from '@neondatabase/serverless';
 import { invoices, customers, revenue, users } from '../lib/placeholder-data';
 
-const sql = neon(process.env.DATABASE_URL!);
+const sql = neon(process.env.NEON_DATABASE_URL!);
 
 async function seedUsers() {
   // await sql`CREATE EXTENSION IF NOT EXISTS "uuid-ossp"`;
